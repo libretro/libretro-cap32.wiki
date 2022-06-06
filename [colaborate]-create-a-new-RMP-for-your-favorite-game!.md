@@ -1,0 +1,48 @@
+You could share your RMP files and apply to CAP32.
+
+There are some examples: [/contrib/remaps](https://github.com/libretro/libretro-cap32/tree/master/contrib/remaps)
+
+# bind input keys
+
+You could assing a key using a custom RMP libretro template `input_player1_key_...`. Example: `input_player1_key_a`.
+You could assing a name for a bind using the template `input_player1_key_..._name`. Example: `input_player1_key_a_name`.
+
+```
+input_player1_key_a = "97"
+input_player1_key_a_name = "Move forward"
+input_player1_key_b = "122"
+input_player1_key_b_name = "Send adso Forward"
+```
+
+## input / map type
+Use `entry_map_type` to set your map/clean, there are two types of bind mapping:
+ * keep: use joystick as base and add/changes inputs given above
+ * clean: clear all default binds and only uses the given above
+
+Example:
+```
+entry_map_type = "clean"
+```
+
+# Load commands
+special commands: 
+
+ *    [enter] => \n
+ *    [quote] => "
+ *    [wait] => wait 5 seconds
+
+Examples:
+
+ * `entry_command = "|CPM"`
+ * `entry_command = "RUN[quote]GAME.BAS"`
+
+# game hashes
+The game to be detected need a hash to be found, use clean-cpc-db to get a correct hash. 
+You could assing a hash using prefix `entry_hash_` with a number (Max. 16). Examples:
+
+```
+entry_hash_1 = "0xbf188ce3" # (UK) (128K) (2017) (clean-cpc-db)
+entry_hash_2 = "0x6e5f98ff" # (UK) (128K) (2017) (cpc-power)
+```
+
+
