@@ -34,7 +34,8 @@ special commands:
 Examples:
 
  * `entry_command = "|CPM"`
- * `entry_command = "RUN[quote]GAME.BAS"`
+ * `entry_command = "|CPM"`
+ * `entry_command = "RUN[quote]DISK[enter][wait]1[enter]"`
 
 # game hashes
 The game to be detected need a hash to be found, use clean-cpc-db to get a correct hash. 
