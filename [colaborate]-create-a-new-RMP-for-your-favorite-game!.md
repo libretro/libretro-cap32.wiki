@@ -46,4 +46,9 @@ entry_hash_1 = "0xbf188ce3" # (UK) (128K) (2017) (clean-cpc-db)
 entry_hash_2 = "0x6e5f98ff" # (UK) (128K) (2017) (cpc-power)
 ```
 
+# test build
 
+```
+python contrib/remap2db.py ./contrib/remaps ./libretro-common/include/libretro.h > ./libretro/db/entries.h
+make clean && make
+```
