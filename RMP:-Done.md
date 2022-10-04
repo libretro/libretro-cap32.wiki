@@ -1,5 +1,6 @@
 Legend: 
 * :zap:  No need RMP - Working OOTB
+* :adhesive_bandage:  Loading Fix
 * :joystick: Ready
 
 
