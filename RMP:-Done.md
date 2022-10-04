@@ -7,6 +7,7 @@ Legend:
 
 | Game | RMP |
 | --- | --- |
+| 3D Grand Prix (1985) | :joystick: |
 | 1942 | :joystick: |
 | 1943 | :joystick: |
 | Abadia Del Crimen / Abbey Of Crime | :joystick: |
@@ -15,6 +16,8 @@ Legend:
 | Aventura Original | :joystick: |
 | Batman (1986) | :joystick: |
 | Beach Buggy | :joystick: |
+| Beach-Head / II | :zap: |
+| Boloncio (1986) | :joystick: |
 | Bubble Bobble 1-2 | :joystick: |
 | Chibi Akuma's Episode 1 Invasion (v1.666) | :joystick: |
 | Cobra - Loriciels | :joystick: |
@@ -23,9 +26,11 @@ Legend:
 | Donkey Kong | :joystick: |
 | Enchanter (1984) | :adhesive_bandage: |
 | Gabrielle (fr) | :joystick: |
+| Ghostbusters (1985) | :joystick: |
 | Gnome Ranger (1987) | :adhesive_bandage: |
 | Gryzor | :joystick: |
 | Hair Boy | :joystick: |
+| Harrier Attack | :joystick: |
 | Head over Hells | :joystick: |
 | Hitchhiker's Guide to the Galaxy, The (1984) | :joystick: |
 | House of Usher (1984) | :zap: |
@@ -37,6 +42,7 @@ Legend:
 | Lancelot (1988) | :adhesive_bandage: |
 | Leather Goddesses of Phobos (1986) | :adhesive_bandage: |
 | Manic Miner | :joystick: |
+| Match Day II | :joystick: |
 | Miss Input 1 | :joystick: |
 | Miss Input 2 | :joystick: |
 | Murder on the Atlantic (1985) | :adhesive_bandage: |
