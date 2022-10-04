@@ -14,10 +14,13 @@ Legend:
 | Abu Simbel Profanation (1986) | :joystick: |
 | Asterix and the Magic Carpet | :joystick: |
 | Aventura Original | :joystick: |
+| Barbarian (Palace) (1987) | :joystick: |
 | Batman (1986) | :joystick: |
 | Beach Buggy | :joystick: |
 | Beach-Head (1985) | :zap: |
 | Boloncio (1986) | :joystick: |
+| Boulder Dash 1-6 | :joystick: |
+| Bruce Lee (1984) | :joystick: |
 | Bubble Bobble 1-2 | :joystick: |
 | Chibi Akuma's Episode 1 Invasion (v1.666) | :joystick: |
 | Cobra - Loriciels | :joystick: |
@@ -39,23 +42,27 @@ Legend:
 | Jungle Book (1989) | :adhesive_bandage: |
 | Klax | :joystick: |
 | Knight Lore | :joystick: |
+| Kungfu Master | :zap: |
 | Lancelot (1988) | :adhesive_bandage: |
 | Leather Goddesses of Phobos (1986) | :adhesive_bandage: |
 | Manic Miner | :joystick: |
 | Match Day II | :joystick: |
-| Miss Input 1 | :joystick: |
-| Miss Input 2 | :joystick: |
+| Miss Input 1-2 | :joystick: |
+| Monty Pythons Flying Circus (1990) | :zap: |
 | Murder on the Atlantic (1985) | :adhesive_bandage: |
+| Myth - History in the Making (1989) | :joystick: |
 | Nanako Descends to Hell | :joystick: |
 | Nemesis | :joystick: |
 | Oh Mummy (1984) | :joystick: |
 | Planetfall (1983) | :adhesive_bandage: |
 | Prince of Persia | :joystick: |
+| Pyjamarama (1984) | :zap: |
 | Rick Dangerous (1989) / Rick Dangerous II (1990) | :zap: |
 | Robocop | :joystick: |
 | Secte Noire, La (1990) | :adhesive_bandage: |
 | Shinobi | :joystick: |
 | Shinobu | :joystick: |
+| Silkworm (1988) | :zap: |
 | Sorcerer (1984)(Infocom)[CPM] | :adhesive_bandage: |
 | Sorcery / Sorcery + | :zap: |
 | Spellbreaker (1985) | :joystick: |
