@@ -52,6 +52,7 @@ Legend:
 | Sorcery / Sorcery + | :zap: |
 | Spellbreaker (1985) | :joystick: |
 | Suspended (1983) | :joystick: |
+| Switchblade (1991) | :zap: |
 | Target Renegade | :joystick: |
 | Thanatos | :joystick: |
 | Turrican II | :zap: |
@@ -59,6 +60,6 @@ Legend:
 | Wishbringer (1985) | :joystick: |
 | Witness, The (1984) | :joystick: |
 | Wonderboy | :joystick: |
-| Zork I - The Great Underground Empire (1986) | :joystick: |
-| Zork II - The Wizard of Frobozz (1986) | :joystick: |
-| Zork III - The Dungeon Master (1986) | :joystick: |
+| Zork I - The Great Underground Empire (1986) | Loading Fix |
+| Zork II - The Wizard of Frobozz (1986) | Loading Fix |
+| Zork III - The Dungeon Master (1986) | Loading Fix |
