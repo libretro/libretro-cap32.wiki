@@ -1,5 +1,3 @@
-## RMP list - WIP
-
 Legend: 
 * :zap:  No need RMP - Working OOTB
 * :joystick: Ready
