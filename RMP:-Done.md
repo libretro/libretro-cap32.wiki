@@ -16,7 +16,7 @@ Legend:
 | Aventura Original | :joystick: |
 | Batman (1986) | :joystick: |
 | Beach Buggy | :joystick: |
-| Beach-Head / II | :zap: |
+| Beach-Head (1985) | :zap: |
 | Boloncio (1986) | :joystick: |
 | Bubble Bobble 1-2 | :joystick: |
 | Chibi Akuma's Episode 1 Invasion (v1.666) | :joystick: |
