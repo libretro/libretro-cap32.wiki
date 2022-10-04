@@ -48,7 +48,8 @@ Legend:
 | Secte Noire, La (1990) | :joystick: |
 | Shinobi | :joystick: |
 | Shinobu | :joystick: |
-| Sorcerer (1984)(Infocom)[CPM] | :joystick: |
+| Sorcerer (1984)(Infocom)[CPM] | Loading Fix |
+| Sorcery / Sorcery + | :zap: |
 | Spellbreaker (1985) | :joystick: |
 | Suspended (1983) | :joystick: |
 | Target Renegade | :joystick: |
