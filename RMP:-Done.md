@@ -3,6 +3,7 @@ Legend:
 * :joystick: Ready
 
 
+
 | Game | RMP |
 | --- | --- |
 | 1942 | :joystick: |
@@ -17,38 +18,38 @@ Legend:
 | Chibi Akuma's Episode 1 Invasion (v1.666) | :joystick: |
 | Cobra - Loriciels | :joystick: |
 | Colossus Mahjong (1987) | :joystick: |
-| Cutthroats (1984) | :joystick: |
+| Cutthroats (1984) | :adhesive_bandage: |
 | Donkey Kong | :joystick: |
-| Enchanter (1984) | :joystick: |
+| Enchanter (1984) | :adhesive_bandage: |
 | Gabrielle (fr) | :joystick: |
-| Gnome Ranger (1987) | :joystick: |
+| Gnome Ranger (1987) | :adhesive_bandage: |
 | Gryzor | :joystick: |
 | Hair Boy | :joystick: |
 | Head over Hells | :joystick: |
 | Hitchhiker's Guide to the Galaxy, The (1984) | :joystick: |
 | House of Usher (1984) | :zap: |
 | Ikari Warriors | :joystick: |
-| Infidel (1986) | :joystick: |
-| Jungle Book (1989) | :joystick: |
+| Infidel (1986) | :adhesive_bandage: |
+| Jungle Book (1989) | :adhesive_bandage: |
 | Klax | :joystick: |
 | Knight Lore | :joystick: |
-| Lancelot (1988) | :joystick: |
-| Leather Goddesses of Phobos (1986) | :joystick: |
+| Lancelot (1988) | :adhesive_bandage: |
+| Leather Goddesses of Phobos (1986) | :adhesive_bandage: |
 | Manic Miner | :joystick: |
 | Miss Input 1 | :joystick: |
 | Miss Input 2 | :joystick: |
-| Murder on the Atlantic (1985) | :joystick: |
+| Murder on the Atlantic (1985) | :adhesive_bandage: |
 | Nanako Descends to Hell | :joystick: |
 | Nemesis | :joystick: |
 | Oh Mummy (1984) | :joystick: |
-| Planetfall (1983) | :joystick: |
+| Planetfall (1983) | :adhesive_bandage: |
 | Prince of Persia | :joystick: |
 | Rick Dangerous (1989) / Rick Dangerous II (1990) | :zap: |
 | Robocop | :joystick: |
-| Secte Noire, La (1990) | :joystick: |
+| Secte Noire, La (1990) | :adhesive_bandage: |
 | Shinobi | :joystick: |
 | Shinobu | :joystick: |
-| Sorcerer (1984)(Infocom)[CPM] | Loading Fix |
+| Sorcerer (1984)(Infocom)[CPM] | :adhesive_bandage: |
 | Sorcery / Sorcery + | :zap: |
 | Spellbreaker (1985) | :joystick: |
 | Suspended (1983) | :joystick: |
@@ -56,10 +57,10 @@ Legend:
 | Target Renegade | :joystick: |
 | Thanatos | :joystick: |
 | Turrican II | :zap: |
-| Vera Cruz Affair, The (1986) | :joystick: |
-| Wishbringer (1985) | :joystick: |
-| Witness, The (1984) | :joystick: |
+| Vera Cruz Affair, The (1986) | :adhesive_bandage: |
+| Wishbringer (1985) | :adhesive_bandage: |
+| Witness, The (1984) | :adhesive_bandage: |
 | Wonderboy | :joystick: |
-| Zork I - The Great Underground Empire (1986) | Loading Fix |
-| Zork II - The Wizard of Frobozz (1986) | Loading Fix |
-| Zork III - The Dungeon Master (1986) | Loading Fix |
+| Zork I - The Great Underground Empire (1986) | :adhesive_bandage: |
+| Zork II - The Wizard of Frobozz (1986) | :adhesive_bandage: |
+| Zork III - The Dungeon Master (1986) | :adhesive_bandage: |
