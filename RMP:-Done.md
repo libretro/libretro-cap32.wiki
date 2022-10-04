@@ -53,6 +53,7 @@ Legend:
 | Suspended (1983) | :joystick: |
 | Target Renegade | :joystick: |
 | Thanatos | :joystick: |
+| Turrican II | :zap: |
 | Vera Cruz Affair, The (1986) | :joystick: |
 | Wishbringer (1985) | :joystick: |
 | Witness, The (1984) | :joystick: |
