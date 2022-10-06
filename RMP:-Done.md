@@ -12,6 +12,8 @@ Legend:
 | 1943 | :joystick: |
 | Abadia Del Crimen / Abbey Of Crime | :joystick: |
 | Abu Simbel Profanation (1986) | :joystick: |
+| Arkanoid (1987) | :joystick: |
+| Arkanoid II - Revenge Of Doh (1988) | :zap: |
 | Army Moves (1986) | :joystick: |
 | Asterix and the Magic Carpet | :joystick: |
 | Aventura Original | :joystick: |
