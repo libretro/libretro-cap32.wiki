@@ -12,15 +12,22 @@ Legend:
 | 3D Grand Prix (1985) | :joystick: |
 | 1942 | :joystick: |
 | 1943 | :joystick: |
-| Abadia Del Crimen / Abbey Of Crime | :joystick: |
+| Abadía Del Crimen / Abbey Of Crime | :joystick: |
 | Abu Simbel Profanation (1986) | :joystick: |
 | Adios A La Casta - Episode 1/2 | :zap: |
+| After The War (1989) | :joystick: |
+| Airwolf (1985) | :zap: |
+| Alien 8 (1985) | :joystick: |
+| AMC - Astro Marine Corps (1989) | :joystick: |
+| Angel Nieto Pole 500 (1990) | :joystick: |
+| Archon I/II | :joystick: |
 | Arkanoid (1987) | :joystick: |
 | Arkanoid II - Revenge Of Doh (1988) | :zap: |
 | Army Moves (1986) | :joystick: |
-| Airwolf (1985) | :zap: |
+| Aspar Grand Prix Master | :joystick: |
 | Asterix and the Magic Carpet | :joystick: |
 | Aventura Original | :sos: |
+| Auf Wiedersehen Monty (1987) | :joystick: |
 | Barbarian (Palace) (1987) | :joystick: |
 | Batman (1986) | :joystick: |
 | Beach Buggy | :joystick: |
