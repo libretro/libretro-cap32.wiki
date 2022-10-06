@@ -12,12 +12,14 @@ Legend:
 | 1943 | :joystick: |
 | Abadia Del Crimen / Abbey Of Crime | :joystick: |
 | Abu Simbel Profanation (1986) | :joystick: |
+| Army Moves (1986) | :joystick: |
 | Asterix and the Magic Carpet | :joystick: |
 | Aventura Original | :joystick: |
 | Barbarian (Palace) (1987) | :joystick: |
 | Batman (1986) | :joystick: |
 | Beach Buggy | :joystick: |
 | Beach-Head (1985) | :zap: |
+| Bedlam (1988) | :zap: |
 | Boloncio (1986) | :joystick: |
 | Boulder Dash 1-6 | :joystick: |
 | Bruce Lee (1984) | :joystick: |
@@ -25,9 +27,12 @@ Legend:
 | Chibi Akuma's Episode 1 Invasion (v1.666) | :joystick: |
 | Cobra - Loriciels | :joystick: |
 | Colossus Mahjong (1987) | :joystick: |
+| Comando Tracer (1988)  | :joystick: |
 | Cutthroats (1984) | :adhesive_bandage: |
 | Donkey Kong | :joystick: |
 | Enchanter (1984) | :adhesive_bandage: |
+| Fernando Martin - Basket Master (1987) | :joystick: |
+| Game Over (1987) | :joystick: |
 | Gabrielle (fr) | :joystick: |
 | Ghostbusters (1985) | :joystick: |
 | Gnome Ranger (1987) | :adhesive_bandage: |
@@ -52,13 +57,18 @@ Legend:
 | Murder on the Atlantic (1985) | :adhesive_bandage: |
 | Myth - History in the Making (1989) | :joystick: |
 | Nanako Descends to Hell | :joystick: |
+| Navy Moves (1988) | :joystick: |
 | Nemesis | :joystick: |
 | Oh Mummy (1984) | :joystick: |
 | Planetfall (1983) | :adhesive_bandage: |
 | Prince of Persia | :joystick: |
 | Pyjamarama (1984) | :zap: |
+| Psycho Hopper (1989) | :zap: |
+| Psycho Pig UXB (1988) | :zap: |
 | Rick Dangerous (1989) / Rick Dangerous II (1990) | :zap: |
 | Robocop | :joystick: |
+| Rygar (1987) | :joystick: |
+| Saint Dragon (1990) | :zap: |
 | Secte Noire, La (1990) | :adhesive_bandage: |
 | Shinobi | :joystick: |
 | Shinobu | :joystick: |
@@ -68,13 +78,17 @@ Legend:
 | Spellbreaker (1985) | :joystick: |
 | Suspended (1983) | :joystick: |
 | Switchblade (1991) | :zap: |
+| SWIV (1991) | :zap: |
+| Side Arms (1988) | :zap: |
 | Target Renegade | :joystick: |
+| Teenage Mutant Hero Turtles (1990) | :joystick: |
 | Thanatos | :joystick: |
 | Turrican II | :zap: |
 | Vera Cruz Affair, The (1986) | :adhesive_bandage: |
 | Wishbringer (1985) | :adhesive_bandage: |
 | Witness, The (1984) | :adhesive_bandage: |
 | Wonderboy | :joystick: |
+| X-Out | :zap: |
 | Zork I - The Great Underground Empire (1986) | :adhesive_bandage: |
 | Zork II - The Wizard of Frobozz (1986) | :adhesive_bandage: |
 | Zork III - The Dungeon Master (1986) | :adhesive_bandage: |
