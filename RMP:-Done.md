@@ -18,7 +18,6 @@ Legend:
 | After The War (1989) | :joystick: |
 | Airwolf (1985) | :zap: |
 | Alien 8 (1985) | :joystick: |
-| AMC - Astro Marine Corps (1989) | :joystick: |
 | Angel Nieto Pole 500 (1990) | :joystick: |
 | Archon I/II | :joystick: |
 | Arkanoid (1987) | :joystick: |
@@ -26,6 +25,7 @@ Legend:
 | Army Moves (1986) | :joystick: |
 | Aspar Grand Prix Master | :joystick: |
 | Asterix and the Magic Carpet | :joystick: |
+| Astro Marine Corps - AMC (1989) | :joystick: |
 | Aventura Original | :sos: |
 | Auf Wiedersehen Monty (1987) | :joystick: |
 | Barbarian (Palace) (1987) | :joystick: |
