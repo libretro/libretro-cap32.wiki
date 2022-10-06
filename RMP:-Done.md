@@ -1,7 +1,9 @@
 Legend: 
 * :zap:  No need RMP - Working OOTB
-* :adhesive_bandage:  Loading Fix
+* :sos:  Loading Fix
 * :joystick: Ready
+
+
 
 
 
@@ -16,7 +18,7 @@ Legend:
 | Arkanoid II - Revenge Of Doh (1988) | :zap: |
 | Army Moves (1986) | :joystick: |
 | Asterix and the Magic Carpet | :joystick: |
-| Aventura Original | :joystick: |
+| Aventura Original | :sos: |
 | Barbarian (Palace) (1987) | :joystick: |
 | Batman (1986) | :joystick: |
 | Beach Buggy | :joystick: |
@@ -30,14 +32,14 @@ Legend:
 | Cobra - Loriciels | :joystick: |
 | Colossus Mahjong (1987) | :joystick: |
 | Comando Tracer (1988)  | :joystick: |
-| Cutthroats (1984) | :adhesive_bandage: |
+| Cutthroats (1984) | :sos: |
 | Donkey Kong | :joystick: |
-| Enchanter (1984) | :adhesive_bandage: |
+| Enchanter (1984) | :sos: |
 | Fernando Martin - Basket Master (1987) | :joystick: |
 | Game Over (1987) | :joystick: |
 | Gabrielle (fr) | :joystick: |
 | Ghostbusters (1985) | :joystick: |
-| Gnome Ranger (1987) | :adhesive_bandage: |
+| Gnome Ranger (1987) | :sos: |
 | Gryzor | :joystick: |
 | Hair Boy | :joystick: |
 | Harrier Attack | :joystick: |
@@ -45,24 +47,24 @@ Legend:
 | Hitchhiker's Guide to the Galaxy, The (1984) | :joystick: |
 | House of Usher (1984) | :zap: |
 | Ikari Warriors | :joystick: |
-| Infidel (1986) | :adhesive_bandage: |
-| Jungle Book (1989) | :adhesive_bandage: |
+| Infidel (1986) | :sos: |
+| Jungle Book (1989) | :sos: |
 | Klax | :joystick: |
 | Knight Lore | :joystick: |
 | Kungfu Master | :zap: |
-| Lancelot (1988) | :adhesive_bandage: |
-| Leather Goddesses of Phobos (1986) | :adhesive_bandage: |
+| Lancelot (1988) | :sos: |
+| Leather Goddesses of Phobos (1986) | :sos: |
 | Manic Miner | :joystick: |
 | Match Day II | :joystick: |
 | Miss Input 1-2 | :joystick: |
 | Monty Pythons Flying Circus (1990) | :zap: |
-| Murder on the Atlantic (1985) | :adhesive_bandage: |
+| Murder on the Atlantic (1985) | :sos: |
 | Myth - History in the Making (1989) | :joystick: |
 | Nanako Descends to Hell | :joystick: |
 | Navy Moves (1988) | :joystick: |
 | Nemesis | :joystick: |
 | Oh Mummy (1984) | :joystick: |
-| Planetfall (1983) | :adhesive_bandage: |
+| Planetfall (1983) | :sos: |
 | Prince of Persia | :joystick: |
 | Pyjamarama (1984) | :zap: |
 | Psycho Hopper (1989) | :zap: |
@@ -71,11 +73,11 @@ Legend:
 | Robocop | :joystick: |
 | Rygar (1987) | :joystick: |
 | Saint Dragon (1990) | :zap: |
-| Secte Noire, La (1990) | :adhesive_bandage: |
+| Secte Noire, La (1990) | :sos: |
 | Shinobi | :joystick: |
 | Shinobu | :joystick: |
 | Silkworm (1988) | :zap: |
-| Sorcerer (1984)(Infocom)[CPM] | :adhesive_bandage: |
+| Sorcerer (1984)(Infocom)[CPM] | :sos: |
 | Sorcery / Sorcery + | :zap: |
 | Spellbreaker (1985) | :joystick: |
 | Suspended (1983) | :joystick: |
@@ -86,11 +88,11 @@ Legend:
 | Teenage Mutant Hero Turtles (1990) | :joystick: |
 | Thanatos | :joystick: |
 | Turrican II | :zap: |
-| Vera Cruz Affair, The (1986) | :adhesive_bandage: |
-| Wishbringer (1985) | :adhesive_bandage: |
-| Witness, The (1984) | :adhesive_bandage: |
+| Vera Cruz Affair, The (1986) | :sos: |
+| Wishbringer (1985) | :sos: |
+| Witness, The (1984) | :sos: |
 | Wonderboy | :joystick: |
 | X-Out | :zap: |
-| Zork I - The Great Underground Empire (1986) | :adhesive_bandage: |
-| Zork II - The Wizard of Frobozz (1986) | :adhesive_bandage: |
-| Zork III - The Dungeon Master (1986) | :adhesive_bandage: |
+| Zork I - The Great Underground Empire (1986) | :sos: |
+| Zork II - The Wizard of Frobozz (1986) | :sos: |
+| Zork III - The Dungeon Master (1986) | :sos: |
