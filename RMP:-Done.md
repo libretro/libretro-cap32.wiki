@@ -86,7 +86,7 @@ Legend:
 | Shinobi | :joystick: |
 | Shinobu | :joystick: |
 | Silkworm (1988) | :zap: |
-| Sorcerer (1984)(Infocom)[CPM] | :sos: |
+| Sorcerer (1984) | :sos: |
 | Sorcery / Sorcery + | :zap: |
 | Spellbreaker (1985) | :joystick: |
 | Suspended (1983) | :joystick: |
