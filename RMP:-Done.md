@@ -18,6 +18,7 @@ Legend:
 | Arkanoid (1987) | :joystick: |
 | Arkanoid II - Revenge Of Doh (1988) | :zap: |
 | Army Moves (1986) | :joystick: |
+| Airwolf (1985) | :zap: |
 | Asterix and the Magic Carpet | :joystick: |
 | Aventura Original | :sos: |
 | Barbarian (Palace) (1987) | :joystick: |
