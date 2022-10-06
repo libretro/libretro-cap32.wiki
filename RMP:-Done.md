@@ -14,6 +14,7 @@ Legend:
 | 1943 | :joystick: |
 | Abadia Del Crimen / Abbey Of Crime | :joystick: |
 | Abu Simbel Profanation (1986) | :joystick: |
+| Adios A La Casta - Episode 1/2 | :zap: |
 | Arkanoid (1987) | :joystick: |
 | Arkanoid II - Revenge Of Doh (1988) | :zap: |
 | Army Moves (1986) | :joystick: |
