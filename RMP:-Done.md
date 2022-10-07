@@ -30,11 +30,13 @@ Legend:
 | Auf Wiedersehen Monty (1987) | :joystick: |
 | Barbarian (Palace) (1987) | :joystick: |
 | Batman (1986) | :joystick: |
+| Batman - The Movie (1989) | :zap: |
 | Beach Buggy | :joystick: |
 | Beach-Head (1985) | :zap: |
 | Bedlam (1988) | :zap: |
 | Boloncio (1986) | :joystick: |
 | Boulder Dash 1-6 | :joystick: |
+| Bounder (1986) | :zap: |
 | Bruce Lee (1984) | :joystick: |
 | Bubble Bobble 1-2 | :joystick: |
 | Chibi Akuma's Episode 1 Invasion (v1.666) | :joystick: |
@@ -45,6 +47,7 @@ Legend:
 | Donkey Kong | :joystick: |
 | Enchanter (1984) | :sos: |
 | Fernando Martin - Basket Master (1987) | :joystick: |
+| Frost Byte (1986) | :zap: |
 | Game Over (1987) | :joystick: |
 | Gabrielle (fr) | :joystick: |
 | Ghostbusters (1985) | :joystick: |
