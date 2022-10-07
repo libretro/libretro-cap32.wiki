@@ -108,6 +108,7 @@ Legend:
 | Secte Noire, La (1990) | :sos: |
 | Shinobi | :joystick: |
 | Shinobu | :joystick: |
+| Side Arms (1988) | :zap: |
 | Silkworm (1988) | :zap: |
 | Sorcerer (1984) | :sos: |
 | Sorcery / Sorcery + | :zap: |
@@ -116,7 +117,6 @@ Legend:
 | Suspended (1983) | :joystick: |
 | Switchblade (1991) | :zap: |
 | SWIV (1991) | :zap: |
-| Side Arms (1988) | :zap: |
 | Target Renegade | :joystick: |
 | Teenage Mutant Hero Turtles (1990) | :joystick: |
 | Thanatos | :joystick: |
