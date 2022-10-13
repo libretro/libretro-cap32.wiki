@@ -41,14 +41,27 @@ Legend:
 | Bruce Lee (1984) | :joystick: |
 | Bubble Bobble 1-2 | :joystick: |
 | Budokan - The Martial Spirit (1990) | :joystick: |
+| Cauldron 1-2 | :zap: |
+| Carlos Sainz (1990) | :joystick: |
+| Castle Master I-II | :joystick: |
+| Championship Sprint | :joystick: |
+| Chase H.Q | :joystick: |
 | Chibi Akuma's Episode 1 Invasion (v1.666) | :joystick: |
+| Chuckie Egg I-II (1985) | :joystick: |
 | Clever & Smart - Mortadelo y Filemon | :zap: |
 | Cobra - Loriciels | :joystick: |
 | Colossus Mahjong (1987) | :joystick: |
-| Comando Tracer (1988)  | :joystick: |
+| Comando Tracer (1988) | :joystick: |
+| Combat School (1987) | :joystick: |
+| Commando - Space Invasion (1985) | :joystick: |
+| Continental Circus (1989) | :joystick: |
+| Corsarios (1988) | :joystick: |
 | Cutthroats (1984) | :sos: |
+| Cybernoid I-II | :joystick: |
+| Dark Side (1988) | :joystick: |
 | Donkey Kong | :joystick: |
 | Dragon Ninja (1988) | :joystick: |
+| Driller (1988) | :joystick: |
 | Enchanter (1984) | :sos: |
 | Exolon (1987) | :joystick: |
 | Fernando Martin - Basket Master (1987) | :joystick: |
@@ -67,10 +80,12 @@ Legend:
 | Hair Boy | :joystick: |
 | Harrier Attack | :joystick: |
 | Head over Hells | :joystick: |
+| Hero Quest (1991) | :joystick: |
 | Hitchhiker's Guide to the Galaxy, The (1984) | :joystick: |
 | House of Usher (1984) | :zap: |
 | Ikari Warriors | :joystick: |
 | Infidel (1986) | :sos: |
+| Jack The Nipper I-II | :joystick: |
 | Jungle Book (1989) | :sos: |
 | Klax | :joystick: |
 | Kane (1986) | :zap: |
@@ -120,6 +135,7 @@ Legend:
 | Target Renegade | :joystick: |
 | Teenage Mutant Hero Turtles (1990) | :joystick: |
 | Thanatos | :joystick: |
+| Total Eclipse I-II (1988) | :joystick: |
 | Tres Luces de Glaurung (1986) | :joystick: |
 | Turrican II | :zap: |
 | Vera Cruz Affair, The (1986) | :sos: |
