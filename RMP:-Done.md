@@ -12,6 +12,7 @@ Legend:
 | Abadía Del Crimen / Abbey Of Crime | :joystick: |
 | Abu Simbel Profanation (1986) | :joystick: |
 | Adios A La Casta - Episode 1/2 | :zap: |
+| After Burner (1988) | :joystick: |
 | After The War (1989) | :joystick: |
 | Airwolf (1985) | :zap: |
 | Alien 8 (1985) | :joystick: |
@@ -41,10 +42,12 @@ Legend:
 | Bruce Lee (1984) | :joystick: |
 | Bubble Bobble 1-2 | :joystick: |
 | Budokan - The Martial Spirit (1990) | :joystick: |
-| Cauldron 1-2 | :zap: |
+| Camelot Warriors (1986) | :joystick: |
 | Carlos Sainz (1990) | :joystick: |
 | Castle Master I-II | :joystick: |
+| Cauldron 1-2 | :zap: |
 | Championship Sprint (1988) | :joystick: |
+| Chessmaster 2000 (1990) | :zap: |
 | Chase H.Q (1989) | :joystick: |
 | Chibi Akuma's Episode 1 Invasion (v1.666) | :joystick: |
 | Chuckie Egg I-II (1985) | :joystick: |
@@ -58,13 +61,24 @@ Legend:
 | Corsarios (1988) | :joystick: |
 | Cutthroats (1984) | :sos: |
 | Cybernoid I-II | :joystick: |
+| Daley Thompson's Decathlon (1985) | :zap: |
+| Daley Thompson's Supertest (1985) | :zap: |
+| Dan Dare I, II, III | :zap: |
+| Dark Fusion (1988) | :zap: |
 | Dark Side (1988) | :joystick: |
+| Darkman (1991) | :zap: |
+| Desperado (1987) | :joystick: |
 | Donkey Kong (1986) | :joystick: |
 | Dragon Ninja (1988) | :joystick: |
 | Driller (1988) | :joystick: |
+| Dynamite Dan (1985) | :joystick: |
+| Dynamite Dan II (1986) | :zap: |
+| Emilio Butragueno Futbol (1988) | :joystick: |
 | Enchanter (1984) | :sos: |
 | Exolon (1987) | :joystick: |
+| Express Raider (1987) | :zap: |
 | Fernando Martin - Basket Master (1987) | :joystick: |
+| Freddy Hardest 1-2 | :joystick: |
 | Frost Byte (1986) | :zap: |
 | Game Over (1987) | :joystick: |
 | Gabrielle (1987) | :joystick: |
