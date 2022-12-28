@@ -1,4 +1,4 @@
-_The core of this list is thanks to nportillo's work (bob compilation), without his idea this initial feature would not exist. From his work the RMPs have been created, but unfortunately they cannot be used as they are, but they are a good basis to work from._
+_The core of this list is thanks to [nportillo's work (bob compilation)](https://github.com/libretro/libretro-cap32/issues/63), without his idea this initial feature would not exist. From his work the RMPs have been created, but unfortunately they cannot be used as they are, but they are a good basis to work from._
 
 Legend: 
 * :zap:  No need RMP - Working OOTB
