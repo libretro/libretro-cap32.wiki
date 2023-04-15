@@ -53,6 +53,7 @@ Legend:
 | Chase H.Q (1989) | :joystick: |
 | Chibi Akuma's Episode 1 Invasion (v1.666) | :joystick: |
 | Chuckie Egg I-II (1985) | :joystick: |
+| Classic Invaders (1986) | :joystick: |
 | Clever & Smart - Mortadelo y Filemon | :zap: |
 | Cobra - Loriciels | :joystick: |
 | Colossus Mahjong (1987) | :joystick: |
@@ -70,6 +71,8 @@ Legend:
 | Dark Side (1988) | :joystick: |
 | Darkman (1991) | :zap: |
 | Desperado (1987) | :joystick: |
+| Deathsville (1986) | :joystick: |
+| Dizzy (1988) | :zap: |
 | Donkey Kong (1986) | :joystick: |
 | Dragon Ninja (1988) | :joystick: |
 | Driller (1988) | :joystick: |
@@ -91,6 +94,7 @@ Legend:
 | Ghouls & Ghosts (1989) | :joystick: |
 | Gnome Ranger (1987) | :sos: |
 | Goody (1987) | :joystick: |
+| Green Beret (1986) | :zap: |
 | Gryzor (1987) | :joystick: |
 | Gunfright (1985) | :joystick: |
 | Hair Boy (2016) | :joystick: |
@@ -99,8 +103,11 @@ Legend:
 | Hero Quest (1991) | :joystick: |
 | Hitchhiker's Guide to the Galaxy, The (1984) | :joystick: |
 | House of Usher (1984) | :zap: |
+| Ice Breaker (1990) | :joystick: |
 | Ikari Warriors (1986) | :joystick: |
 | Infidel (1986) | :sos: |
+| International Karate Plus (1988) | :zap: |
+| Impossamole (1990) | :zap: |
 | Jack The Nipper I-II | :joystick: |
 | Jungle Book (1989) | :sos: |
 | Klax (1990) | :joystick: |
@@ -110,8 +117,10 @@ Legend:
 | Lancelot (1988) | :sos: |
 | Leather Goddesses of Phobos (1986) | :sos: |
 | Light Force (1986) | :zap: |
+| Mad Mix Game (1988) | :joystick: |
 | Manic Miner (1984) | :joystick: |
 | Match Day II (1987) | :joystick: |
+| Mega Phoenix (1991) | :joystick: |
 | Miss Input 1-2 | :joystick: |
 | Monty Pythons Flying Circus (1990) | :zap: |
 | Murder on the Atlantic (1985) | :sos: |
