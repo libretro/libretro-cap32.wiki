@@ -14,6 +14,7 @@ Legend:
 | Abadía Del Crimen / Abbey Of Crime | :joystick: |
 | Abu Simbel Profanation (1986) | :joystick: |
 | Acornsoft Pacman (2006) | :zap: |
+| Addams Family (1991) | :joystick: |
 | Adios A La Casta - Episode 1/2 | :zap: |
 | After Burner (1988) | :joystick: |
 | After The War (1989) | :joystick: |
@@ -95,6 +96,7 @@ Legend:
 | Ghouls & Ghosts (1989) | :joystick: |
 | Gnome Ranger (1987) | :sos: |
 | Goody (1987) | :joystick: |
+| Goonies (1986) | :joystick: |
 | Green Beret (1986) | :zap: |
 | Gryzor (1987) | :joystick: |
 | Gunfright (1985) | :joystick: |
@@ -109,6 +111,7 @@ Legend:
 | Infidel (1986) | :sos: |
 | International Karate Plus (1988) | :zap: |
 | Impossamole (1990) | :zap: |
+| Island of Dr Destructo (1987) | :joystick: |
 | Ivan Ironman Super Off Road (1990) | :joystick: |
 | Jack The Nipper I-II | :joystick: |
 | Jungle Book (1989) | :sos: |
@@ -166,6 +169,7 @@ Legend:
 | Rygar (1987) | :joystick: |
 | R-Type (Easter Egg - Remake) (2012) | :zap: |
 | Sabre Wulf (1985) | :joystick: |
+| Sacred Armour Of Antiriad (1986) | :zap: |
 | Sai Combat (1986) | :zap: |
 | Saint Dragon (1990) | :zap: |
 | Satan (1989) | :joystick: |
@@ -193,18 +197,33 @@ Legend:
 | Suspended (1983) | :joystick: |
 | Switchblade (1991) | :zap: |
 | SWIV (1991) | :zap: |
+| Tapper (1986) | :joystick: |
 | Target Renegade (1988) | :joystick: |
+| Techno Cop (1988) | :joystick: |
 | Teenage Mutant Hero Turtles (1990) | :joystick: |
 | Thanatos (1986) | :joystick: |
+| Three Weeks in Paradise (1985) | :joystick: |
+| Thundercats (1987) | :zap: |
 | Total Eclipse I-II (1988) | :joystick: |
+| Trailblazer (1986) | :zap: |
+| Trantor The Last Stormtrooper (1987) | :joystick: |
 | Tres Luces de Glaurung (1986) | :joystick: |
-| Turrican II | :zap: |
+| Turbo Girl (1988) | :joystick: |
+| Turrican I-II | :zap: |
 | Vera Cruz Affair, The (1986) | :sos: |
+| Victory Road (1988) | :joystick: |
+| Vindicator - Green Beret II (1988) | :zap: |
+| Warlock (1987) | :joystick: |
 | Way Of The Exploding Fist (1985) | :joystick: |
+| WEC Le Mans (1988) | :joystick: |
+| West Bank (1985) | :joystick: |
+| Wings of Fury (1989) | :zap: |
+| Winter Games (1986) | :joystick: |
 | Wishbringer (1985) | :sos: |
 | Witness, The (1984) | :sos: |
 | Wonderboy (1987) | :joystick: |
 | X-Out | :zap: |
+| Xenon (1988) | :joystick: |
 | Zork I - The Great Underground Empire (1986) | :sos: |
 | Zork II - The Wizard of Frobozz (1986) | :sos: |
 | Zork III - The Dungeon Master (1986) | :sos: |
