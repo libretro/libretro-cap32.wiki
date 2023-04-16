@@ -13,6 +13,7 @@ Legend:
 | 1943 (1988) | :joystick: |
 | Abadía Del Crimen / Abbey Of Crime | :joystick: |
 | Abu Simbel Profanation (1986) | :joystick: |
+| Acornsoft Pacman (2006) | :zap: |
 | Adios A La Casta - Episode 1/2 | :zap: |
 | After Burner (1988) | :joystick: |
 | After The War (1989) | :joystick: |
@@ -108,6 +109,7 @@ Legend:
 | Infidel (1986) | :sos: |
 | International Karate Plus (1988) | :zap: |
 | Impossamole (1990) | :zap: |
+| Ivan Ironman Super Off Road (1990) | :joystick: |
 | Jack The Nipper I-II | :joystick: |
 | Jungle Book (1989) | :sos: |
 | Klax (1990) | :joystick: |
@@ -121,39 +123,73 @@ Legend:
 | Manic Miner (1984) | :joystick: |
 | Match Day II (1987) | :joystick: |
 | Mega Phoenix (1991) | :joystick: |
+| Mickey Mouse (1988) | :zap: |
 | Miss Input 1-2 | :joystick: |
 | Monty Pythons Flying Circus (1990) | :zap: |
+| Mot (1989) | :zap: |
+| Mr Heli (1989) | :zap: |
+| Mundial de Futbol (1990) | :joystick: |
 | Murder on the Atlantic (1985) | :sos: |
+| Mutan Zone (1989) | :joystick: |
 | Myth - History in the Making (1989) | :joystick: |
+| Mythos (1990) | :zap: |
 | Nanako Descends to Hell (2009) | :joystick: |
 | Navy Moves (1988) | :joystick: |
+| Nebulus (1988) | :zap: |
 | Nemesis (1987) | :joystick: |
+| Nemesis The Warlock (1987) | :joystick: |
+| Netherworld (1988) | :zap: |
 | Oh Mummy (1984) | :joystick: |
+| Operation Wolf (1988) | :joystick: |
+| Out Run (1987) | :zap: |
+| P-47 Thunderbolt (1989) | :zap: |
+| Panza Kick Boxing (1990) | :zap: |
+| Phantis (1989) | :joystick: |
 | Planetfall (1983) | :sos: |
+| Prehistorik II (1993) | :zap: |
 | Prince of Persia (1990) | :joystick: |
-| Prohibition | :zap: |
+| Pro Tennis (1985) | :joystick: |
+| Prohibition (1987) | :zap: |
 | Psycho Hopper (1989) | :zap: |
 | Psycho Pig UXB (1988) | :zap: |
 | Pyjamarama (1984) | :zap: |
+| Rampage (1987) | :zap: |
 | Rainbow Islands (1989) | :joystick: |
 | Renegade (1987) | :joystick: |
 | Rescate Atlantida (1989) | :joystick: |
 | Rick Dangerous (1989) / Rick Dangerous II (1990) | :zap: |
+| Rock'n Wrestle (1985) | :zap: |
 | Robocop (1989) | :joystick: |
 | Roland In The Caves - Pulga (1984) | :joystick: |
+| Roland In Time (1985) | :joystick: |
 | Roland On The Ropes - Fred (1984) | :joystick: |
 | Rygar (1987) | :joystick: |
+| R-Type (Easter Egg - Remake) (2012) | :zap: |
 | Sabre Wulf (1985) | :joystick: |
+| Sai Combat (1986) | :zap: |
 | Saint Dragon (1990) | :zap: |
+| Satan (1989) | :joystick: |
+| Savage (1988) | :joystick: |
 | Secte Noire, La (1990) | :sos: |
+| Sgrizam (1986) | :joystick: |
+| Shadow Dancer (1991) | :joystick: |
 | Shinobi (1989) | :joystick: |
 | Shinobu (2019) | :joystick: |
 | Side Arms (1988) | :zap: |
 | Silkworm (1988) | :zap: |
+| Sir Fred (1986) | :joystick: |
+| Sirwood (1990) | :zap: |
+| Skate Crazy (1988) | :joystick: |
+| Smash TV (1991) | :joystick: |
+| Sol Negro (1989) | :joystick: |
+| Solomon's Key (1986) | :joystick: |
 | Sorcerer (1984) | :sos: |
 | Sorcery / Sorcery + | :zap: |
 | Space Hawks - Aguilas Del Espacio (1984) | :joystick: |
 | Spellbreaker (1985) | :joystick: |
+| Stormlord II (1990) | :joystick: |
+| Sub Hunter (2011) | :zap: |
+| Super Skweek (1990) | :joystick: |
 | Suspended (1983) | :joystick: |
 | Switchblade (1991) | :zap: |
 | SWIV (1991) | :zap: |
