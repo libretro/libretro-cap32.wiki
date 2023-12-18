@@ -123,6 +123,7 @@ Legend:
 | Jungle Book (1989) | :sos: |
 | Klax (1990) | :joystick: |
 | Kane (1986) | :zap: |
+| Konami's Ping Pong (1986) | :zap: |
 | Knight Lore (1984) | :joystick: |
 | Kungfu Master | :zap: |
 | Lancelot (1988) | :sos: |
