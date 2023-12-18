@@ -236,3 +236,4 @@ Legend:
 | Zork I - The Great Underground Empire (1986) | :sos: |
 | Zork II - The Wizard of Frobozz (1986) | :sos: |
 | Zork III - The Dungeon Master (1986) | :sos: |
+| Zynaps (1987) | :zap: |
