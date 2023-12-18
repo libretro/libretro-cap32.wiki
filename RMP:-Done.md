@@ -49,6 +49,7 @@ Legend:
 | Bubble Bobble 1-2 | :joystick: |
 | Budokan - The Martial Spirit (1990) | :joystick: |
 | Camelot Warriors (1986) | :joystick: |
+| Capitan Trueno (1989) | :joystick: |
 | Carlos Sainz (1990) | :joystick: |
 | Castle Master I-II | :joystick: |
 | Cauldron 1-2 | :zap: |
