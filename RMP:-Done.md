@@ -59,7 +59,7 @@ Legend:
 | Chibi Akuma's Episode 1 Invasion (v1.666) | :joystick: |
 | Chuckie Egg I-II (1985) | :joystick: |
 | Classic Invaders (1986) | :joystick: |
-| Clever & Smart - Mortadelo y Filemon | :zap: |
+| Clever & Smart - Mortadelo y Filemon I, II | :zap: |
 | Cobra - Loriciels | :joystick: |
 | Colossus Mahjong (1987) | :joystick: |
 | Comando Tracer (1988) | :joystick: |
@@ -87,6 +87,7 @@ Legend:
 | Dynamite Dan II (1986) | :zap: |
 | Emilio Butragueno Futbol (1988) | :joystick: |
 | Enchanter (1984) | :sos: |
+| Espada Sagrada (1990) | :joystick: |
 | Exolon (1987) | :joystick: |
 | Express Raider (1987) | :zap: |
 | Fernando Martin - Basket Master (1987) | :joystick: |
@@ -128,6 +129,7 @@ Legend:
 | Kungfu Master | :zap: |
 | Lancelot (1988) | :sos: |
 | Leather Goddesses of Phobos (1986) | :sos: |
+| Light Corridor (1990) | :joystick: |
 | Light Force (1986) | :zap: |
 | Mad Mix Game (1988) | :joystick: |
 | Manic Miner (1984) | :joystick: |
@@ -166,6 +168,7 @@ Legend:
 | Pyjamarama (1984) | :zap: |
 | Rampage (1987) | :zap: |
 | Rainbow Islands (1989) | :joystick: |
+| Red Heat (1989) | :joystick: |
 | Renegade (1987) | :joystick: |
 | Rescate Atlantida (1989) | :joystick: |
 | Rick Dangerous (1989) / Rick Dangerous II (1990) | :zap: |
@@ -180,6 +183,7 @@ Legend:
 | Sacred Armour Of Antiriad (1986) | :zap: |
 | Sai Combat (1986) | :zap: |
 | Saint Dragon (1990) | :zap: |
+| Samurai Warrior - The Battles of Usagi Yojimbo (1988) | :joystick: |
 | Satan (1989) | :joystick: |
 | Savage (1988) | :joystick: |
 | Secte Noire, La (1990) | :sos: |
@@ -217,6 +221,8 @@ Legend:
 | Trailblazer (1986) | :zap: |
 | Trantor The Last Stormtrooper (1987) | :joystick: |
 | Tres Luces de Glaurung (1986) | :joystick: |
+| Tuareg (1988) | :joystick: |
+| Turbo Esprit (1986) | :joystick: |
 | Turbo Girl (1988) | :joystick: |
 | Turrican I-II | :zap: |
 | Vera Cruz Affair, The (1986) | :sos: |
@@ -231,6 +237,7 @@ Legend:
 | Wishbringer (1985) | :sos: |
 | Witness, The (1984) | :sos: |
 | Wonderboy (1987) | :joystick: |
+| WWF Wrestlemania (1991) | :joystick: |
 | X-Out | :zap: |
 | Xenon (1988) | :joystick: |
 | Zork I - The Great Underground Empire (1986) | :sos: |
