@@ -135,6 +135,7 @@ Legend:
 | Mega Phoenix (1991) | :joystick: |
 | Mickey Mouse (1988) | :zap: |
 | Miss Input 1-2 | :joystick: |
+| Mission Elevator (1988) | :zap: |
 | Monty Pythons Flying Circus (1990) | :zap: |
 | Mot (1989) | :zap: |
 | Mr Heli (1989) | :zap: |
