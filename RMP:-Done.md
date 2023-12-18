@@ -21,8 +21,8 @@ Legend:
 | Airwolf (1985) | :zap: |
 | Alien 8 (1985) | :joystick: |
 | Angel Nieto Pole 500 (1990) | :joystick: |
+| Arcade Flight Simulator (1989) | :joystick: |
 | Archon I/II | :joystick: |
-| Arcade Flight Simulator (1989) | :zap: |
 | Arkanoid (1987) | :joystick: |
 | Arkanoid II - Revenge Of Doh (1988) | :zap: |
 | Army Moves (1986) | :joystick: |
