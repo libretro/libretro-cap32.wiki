@@ -31,6 +31,7 @@ Legend:
 | Astro Marine Corps - AMC (1989) | :joystick: |
 | Aventura Original (1989) | :sos: |
 | Auf Wiedersehen Monty (1987) | :joystick: |
+| Baba's Palace (2017) | :joystick: |
 | Barbarian (Palace) (1987) | :joystick: |
 | Batman (1986) | :joystick: |
 | Batman - The Movie (1989) | :zap: |
