@@ -98,6 +98,7 @@ Legend:
 | Gauntlet (1986) | :joystick: |
 | Ghost & Goblins (1986) | :joystick: |
 | Ghostbusters (1985) | :joystick: |
+| Ghostbusters II (1989) | :zap: |
 | Ghouls & Ghosts (1989) | :joystick: |
 | Gnome Ranger (1987) | :sos: |
 | Goody (1987) | :joystick: |
