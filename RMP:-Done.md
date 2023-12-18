@@ -75,6 +75,7 @@ Legend:
 | Dark Fusion (1988) | :zap: |
 | Dark Side (1988) | :joystick: |
 | Darkman (1991) | :zap: |
+| Defend or Die (1985) | :joystick: |
 | Desperado (1987) | :joystick: |
 | Deathsville (1986) | :joystick: |
 | Dizzy (1988) | :zap: |
