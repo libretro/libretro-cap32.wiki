@@ -206,6 +206,7 @@ Legend:
 | Target Renegade (1988) | :joystick: |
 | Techno Cop (1988) | :joystick: |
 | Teenage Mutant Hero Turtles (1990) | :joystick: |
+| Tesoro Perdido De Cuauhtemoc (2017) | :zap: |
 | Thanatos (1986) | :joystick: |
 | Three Weeks in Paradise (1985) | :joystick: |
 | Thundercats (1987) | :zap: |
