@@ -45,6 +45,7 @@ Legend:
 | Boulder Dash 1-6 | :joystick: |
 | Bounder (1986) | :zap: |
 | BMX Simulator (1987) | :joystick: |
+| Bride of Frankenstein (1987) | :zap: |
 | Bruce Lee (1984) | :joystick: |
 | Bubble Bobble 1-2 | :joystick: |
 | Budokan - The Martial Spirit (1990) | :joystick: |
@@ -117,6 +118,7 @@ Legend:
 | Ikari Warriors (1986) | :joystick: |
 | Infidel (1986) | :sos: |
 | International Karate Plus (1988) | :zap: |
+| Impossaball (1989) | :zap: |
 | Impossamole (1990) | :zap: |
 | Island of Dr Destructo (1987) | :joystick: |
 | Ivan Ironman Super Off Road (1990) | :joystick: |
@@ -131,11 +133,13 @@ Legend:
 | Leather Goddesses of Phobos (1986) | :sos: |
 | Light Corridor (1990) | :joystick: |
 | Light Force (1986) | :zap: |
+| Madballs (1987) | :zap: |
 | Mad Mix Game (1988) | :joystick: |
 | Manic Miner (1984) | :joystick: |
 | Match Day II (1987) | :joystick: |
 | Mega Phoenix (1991) | :joystick: |
 | Mickey Mouse (1988) | :zap: |
+| Mikie (1986) | :joystick: |
 | Miss Input 1-2 | :joystick: |
 | Mission Elevator (1988) | :zap: |
 | Monty Pythons Flying Circus (1990) | :zap: |
@@ -189,6 +193,7 @@ Legend:
 | Secte Noire, La (1990) | :sos: |
 | Sgrizam (1986) | :joystick: |
 | Shadow Dancer (1991) | :joystick: |
+| Shao-Lin's Road (1986) | :zap: |
 | Shinobi (1989) | :joystick: |
 | Shinobu (2019) | :joystick: |
 | Side Arms (1988) | :zap: |
@@ -206,6 +211,7 @@ Legend:
 | Stormlord II (1990) | :joystick: |
 | Sub Hunter (2011) | :zap: |
 | Super Skweek (1990) | :joystick: |
+| Super Stuntman (1988) | :joystick: |
 | Suspended (1983) | :joystick: |
 | Switchblade (1991) | :zap: |
 | SWIV (1991) | :zap: |
@@ -225,6 +231,7 @@ Legend:
 | Turbo Esprit (1986) | :joystick: |
 | Turbo Girl (1988) | :joystick: |
 | Turrican I-II | :zap: |
+| Vendetta (1990) | :joystick: |
 | Vera Cruz Affair, The (1986) | :sos: |
 | Victory Road (1988) | :joystick: |
 | Vindicator - Green Beret II (1988) | :zap: |
@@ -236,6 +243,7 @@ Legend:
 | Winter Games (1986) | :joystick: |
 | Wishbringer (1985) | :sos: |
 | Witness, The (1984) | :sos: |
+| Wizard Willy (1989) | :zap: |
 | Wonderboy (1987) | :joystick: |
 | WWF Wrestlemania (1991) | :joystick: |
 | X-Out | :zap: |
