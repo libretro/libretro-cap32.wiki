@@ -66,6 +66,7 @@ Legend:
 | Classic Axiens (1988) | :joystick: |
 | Clever & Smart - Mortadelo y Filemon I, II | :zap: |
 | Cobra - Loriciels | :joystick: |
+| Cobras Arc (1986) | :zap: |
 | Colossus Mahjong (1987) | :joystick: |
 | Comando Tracer (1988) | :joystick: |
 | Combat School (1987) | :joystick: |
