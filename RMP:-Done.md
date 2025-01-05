@@ -9,6 +9,7 @@ Legend:
 | Game | RMP |
 | --- | --- |
 | 3D Grand Prix (1985) | :joystick: |
+| 180 - Darts (1986) | :joystick: |
 | 1942 (1986) | :joystick: |
 | 1943 (1988) | :joystick: |
 | Abadía Del Crimen / Abbey Of Crime | :joystick: |
@@ -82,6 +83,7 @@ Legend:
 | Dark Fusion (1988) | :zap: |
 | Dark Side (1988) | :joystick: |
 | Darkman (1991) | :zap: |
+| Dawn of Kernel (2018) | :zap: |
 | Defend or Die (1985) | :joystick: |
 | Deflektor (1987) | :joystick: |
 | Desperado (1987) | :joystick: |
@@ -104,6 +106,7 @@ Legend:
 | Game Over (1987) | :joystick: |
 | Gabrielle (1987) | :joystick: |
 | Galactic Plague - Plaga Galáctica (1984) | :joystick: |
+| Galactic Tomb (2018) | :joystick: |
 | Garfield (1988) | :joystick: |
 | Gauntlet (1986) | :joystick: |
 | Ghost & Goblins (1986) | :joystick: |
@@ -112,10 +115,12 @@ Legend:
 | Ghouls & Ghosts (1989) | :joystick: |
 | Glen Hoddle Soccer (1986) | :sos: |
 | Gnome Ranger (1987) | :sos: |
+| Golden Tail (2016) | :zap: |
 | Goody (1987) | :joystick: |
 | Goonies (1986) | :joystick: |
 | Green Beret (1986) | :zap: |
 | Gryzor (1987) | :joystick: |
+| Guerra de Gamber (2014) | :joystick: |
 | Gunfright (1985) | :joystick: |
 | Hair Boy (2016) | :joystick: |
 | Harrier Attack (1984) | :joystick: |
@@ -136,6 +141,7 @@ Legend:
 | Italia 90 (1990) | :joystick: |
 | Ivan Ironman Super Off Road (1990) | :joystick: |
 | J.T 37 (1990) | :sos: |
+| Jarlac (2018) | :joystick: |
 | Jack The Nipper I-II | :joystick: |
 | Jungle Book (1989) | :sos: |
 | Klax (1990) | :joystick: |
@@ -145,10 +151,12 @@ Legend:
 | Kungfu Master | :zap: |
 | Lancelot (1988) | :sos: |
 | Leather Goddesses of Phobos (1986) | :sos: |
+| Legend of Steel (2018) | :joystick: |
 | Light Corridor (1990) | :joystick: |
 | Light Force (1986) | :zap: |
 | Madballs (1987) | :zap: |
 | Mad Mix Game (1988) | :joystick: |
+| Magica (2016) | :zap: |
 | Manic Miner (1984) | :joystick: |
 | Match Day II (1987) | :joystick: |
 | Mega Phoenix (1991) | :joystick: |
@@ -173,6 +181,7 @@ Legend:
 | Netherworld (1988) | :zap: |
 | Octoplex (1989) | :sos: |
 | Oh Mummy (1984) | :joystick: |
+| Operation Alexandra (2018) | :zap: |
 | Operation Wolf (1988) | :joystick: |
 | Out Run (1987) | :zap: |
 | P-47 Thunderbolt (1989) | :zap: |
@@ -193,6 +202,7 @@ Legend:
 | Raid (1985) | :sos: |
 | Red Heat (1989) | :joystick: |
 | Red Sunset (2021) | :sos: |
+| Relentless (2013) | :zap: |
 | Renegade (1987) | :joystick: |
 | Rescate Atlantida (1989) | :joystick: |
 | Rick Dangerous (1989) / Rick Dangerous II (1990) | :zap: |
@@ -228,12 +238,14 @@ Legend:
 | Sorcerer (1984) | :sos: |
 | Sorcery / Sorcery + | :zap: |
 | Space Hawks - Aguilas Del Espacio (1984) | :joystick: |
+| Space Moves (2020) | :joystick: |
 | Space Smugglers (1989) | :joystick: |
 | Spellbreaker (1985) | :joystick: |
 | Spitfire 40 (1985) | :joystick: |
 | Sport (1989) | :joystick: |
 | Stormlord II (1990) | :joystick: |
 | Sub Hunter (2011) | :zap: |
+| Super Edge Grinder (2012) | :zap: |
 | Super Skweek (1990) | :joystick: |
 | Super Stuntman (1988) | :joystick: |
 | Suspended (1983) | :joystick: |
