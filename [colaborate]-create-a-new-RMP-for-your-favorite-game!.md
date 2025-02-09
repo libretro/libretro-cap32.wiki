@@ -17,7 +17,7 @@ input_player1_key_b_name = "Send adso Forward"
 Or player 2:
 
 ```
-input_player2_key_a = "$200" # raw value
+input_player2_key_a = "$200" # raw value (retro_joystick_button UP)
 input_player2_key_a_name = "Joy UP"
 ...
 ```
