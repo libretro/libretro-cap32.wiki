@@ -4,7 +4,7 @@ There are some examples: [/contrib/remaps](https://github.com/libretro/libretro-
 
 # bind input keys
 
-You could assing [**a key** (see RETROK)](https://github.com/libretro/libretro-cap32/blob/master/libretro-common/include/libretro.h#L365) using a [RMP libretro](https://docs.libretro.com/guides/overrides/#overrides-cfg-remaps-rmp) template `input_player1_key_...`. Example: `input_player1_key_a`.
+You could assing [**a key** (see RETROK)](https://github.com/libretro/libretro-cap32/blob/master/libretro-common/include/libretro.h#L365) or [**a joy bind** (see retro_events#retro_joystick_button enum)](https://github.com/libretro/libretro-cap32/blob/master/libretro/retro_events.h#L149) using a [RMP libretro](https://docs.libretro.com/guides/overrides/#overrides-cfg-remaps-rmp) template `input_player1_key_...`. Example: `input_player1_key_a`.
 You could assing a name for a bind using the template `input_player1_key_..._name`. Example: `input_player1_key_a_name`. 
 
 ```
