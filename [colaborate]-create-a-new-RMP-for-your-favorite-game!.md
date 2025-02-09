@@ -14,6 +14,14 @@ input_player1_key_b = "122"
 input_player1_key_b_name = "Send adso Forward"
 ```
 
+Or player 2:
+
+```
+input_player2_key_a = "$200" # raw value
+input_player2_key_a_name = "Joy UP"
+...
+```
+
 ## input / map type
 Use `entry_map_type` to set your map/clean, there are two types of bind mapping:
  * keep: use joystick as base and add/changes inputs given above
