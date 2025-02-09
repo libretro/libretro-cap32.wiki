@@ -8,7 +8,7 @@ You could assing [**a key** (see RETROK)](https://github.com/libretro/libretro-c
 You could assing a name for a bind using the template `input_player1_key_..._name`. Example: `input_player1_key_a_name`. 
 
 ```
-input_player1_key_a = "97"
+input_player1_key_a = "97" # normal key from RETROK
 input_player1_key_a_name = "Move forward"
 input_player1_key_b = "122"
 input_player1_key_b_name = "Send adso Forward"
