@@ -38,6 +38,7 @@ Legend:
 | Barbarian (Palace) (1987) | :joystick: |
 | Batman (1986) | :joystick: |
 | Batman - The Movie (1989) | :zap: |
+| Batty (1987) | :joystick: :joystick: |
 | Beach Buggy (1987) | :joystick: |
 | Beach-Head (1985) | :zap: |
 | Beach Voley (1989) | :joystick: |
@@ -132,7 +133,7 @@ Legend:
 | House of Usher (1984) | :zap: |
 | Hustler (1985) | :joystick: |
 | Ice Breaker (1990) | :joystick: |
-| Ikari Warriors (1986) | :joystick: |
+| Ikari Warriors (1986) | :joystick: :joystick: :sos: |
 | Infidel (1986) | :sos: |
 | International Karate Plus (1988) | :zap: |
 | Impossaball (1989) | :zap: |
@@ -158,7 +159,7 @@ Legend:
 | Mad Mix Game (1988) | :joystick: |
 | Magica (2016) | :zap: |
 | Manic Miner (1984) | :joystick: |
-| Match Day II (1987) | :joystick: |
+| Match Day II (1987) | :joystick: :joystick: |
 | Mega Phoenix (1991) | :joystick: |
 | Mickey Mouse (1988) | :zap: |
 | Mikie (1986) | :joystick: |
