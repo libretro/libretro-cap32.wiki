@@ -51,7 +51,7 @@ Legend:
 | BMX Simulator (1987) | :joystick: |
 | Bride of Frankenstein (1987) | :zap: |
 | Bruce Lee (1984) | :joystick: |
-| Bubble Bobble 1-2 | :joystick: |
+| Bubble Bobble 1-2 | :joystick: :joystick: |
 | Budokan - The Martial Spirit (1990) | :joystick: |
 | Camelot Warriors (1986) | :joystick: |
 | Capitan Trueno (1989) | :joystick: |
@@ -252,7 +252,7 @@ Legend:
 | Switchblade (1991) | :zap: |
 | SWIV (1991) | :zap: |
 | Tapper (1986) | :joystick: |
-| Target Renegade (1988) | :joystick: |
+| Target Renegade (1988) | :joystick: :joystick: |
 | Techno Cop (1988) | :joystick: |
 | Teenage Mutant Hero Turtles (1990) | :joystick: |
 | Tesoro Perdido De Cuauhtemoc (2017) | :zap: |
