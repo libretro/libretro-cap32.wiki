@@ -17,10 +17,14 @@ input_player1_key_b_name = "Send adso Forward"
 Or player 2:
 
 ```
+input_player2_key_up = "$DB_CLEAN" # empty / cleaned bind
+input_player2_key_up_name = "Unused"
 input_player2_key_a = "$200" # raw value (retro_joystick_button UP)
 input_player2_key_a_name = "Joy UP"
 ...
 ```
+
+
 
 ## input / map type
 Use `entry_map_type` to set your map/clean, there are two types of bind mapping:
