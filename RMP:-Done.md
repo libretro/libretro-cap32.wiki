@@ -11,7 +11,7 @@ Legend:
 | 3D Grand Prix (1985) | :joystick: |
 | 180 - Darts (1986) | :joystick: |
 | 1942 (1986) | :joystick: |
-| 1943 (1988) | :joystick: |
+| 1943 (1988) | :joystick: :joystick: |
 | Abadía Del Crimen / Abbey Of Crime | :joystick: |
 | Abu Simbel Profanation (1986) | :joystick: |
 | Acornsoft Pacman (2006) | :zap: |
