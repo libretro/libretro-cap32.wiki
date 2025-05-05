@@ -116,6 +116,7 @@ Legend:
 | Ghouls & Ghosts (1989) | :joystick: |
 | Glen Hoddle Soccer (1986) | :sos: |
 | Gnome Ranger (1987) | :sos: |
+| Golden Axe (1990) | :joystick: :joystick: |
 | Golden Tail (2016) | :zap: |
 | Goody (1987) | :joystick: |
 | Goonies (1986) | :joystick: |
