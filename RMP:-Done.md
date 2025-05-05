@@ -134,7 +134,7 @@ Legend:
 | House of Usher (1984) | :zap: |
 | Hustler (1985) | :joystick: |
 | Ice Breaker (1990) | :joystick: |
-| Ikari Warriors (1986) | :joystick: :joystick: :sos: |
+| Ikari Warriors (1986) | :joystick: :joystick: |
 | Infidel (1986) | :sos: |
 | International Karate Plus (1988) | :zap: |
 | Impossaball (1989) | :zap: |
